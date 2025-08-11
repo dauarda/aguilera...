@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #000;
+  
+    background-image:
+      url('castelo2.jpg')
+      url('castelo2.jpg'),
+      url('castelo3.jpg'),
+      url('castelo4.jpg'),
+      url('castelo5.jpg'),
+      url('castelo6.jpg');
+      
+    background-repeat: no-repeat;
+    background-position:
+      center top,
+      left top,
+      right top,
+      left bottom,
+      right bottom,
+      center bottom;
+      
+    background-size:
+      cover,
+      200px 150px,
+      200px 150px,
+      180px 130px,
+      180px 130px,
+      300px 200px;
+    
+    background-attachment: fixed;
+  }
+  
+  /* Fundo semi-transparente para leitura */
+  header, section, footer {
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 10px;
+  }
+  
+  /* Imagens na linha */
+  .images-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .images-row img {
+    max-width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.7);
+  }
+  
